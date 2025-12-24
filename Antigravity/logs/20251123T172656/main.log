@@ -1,0 +1,70 @@
+2025-11-23 17:26:56.977 [info] Using Cloud Code URL: https://daily-cloudcode-pa.sandbox.googleapis.com
+2025-11-23 17:26:56.980 [info] [BrowserOnboardingClientMainService] Starting browser onboarding server
+2025-11-23 17:26:57.028 [error] Error initializing AntigravityAuthMainService: No OAuth token available. User must be logged in.
+2025-11-23 17:26:57.038 [info] update#setState idle
+2025-11-23 17:26:57.040 [info] [BrowserOnboardingClientServer] Browser onboarding server started on http://localhost:36903
+2025-11-23 17:26:57.040 [info] [CascadeMonitoringServer] Monitoring server started on http://localhost:9102/antigravity
+2025-11-23 17:27:00.369 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:27:03.072 [info] Pruning 0 of 0 trajectory summaries
+2025-11-23 17:27:03.160 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:27:05.450 [info] [AgentClientServer] Cascade initializing for worksapce 
+2025-11-23 17:27:05.450 [info] [AgentClientServer] Starting server
+2025-11-23 17:27:05.454 [info] [AgentClientServer] Read HTML file, length: 127
+2025-11-23 17:27:05.455 [info] [AgentClientServer] Cascade server started on http://localhost:9091
+2025-11-23 17:27:05.455 [info] [AgentClientServer] Cascade server started on port 9091
+2025-11-23 17:27:06.155 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:27:09.160 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:27:10.209 [info] Pruning 0 of 0 trajectory summaries
+2025-11-23 17:27:12.159 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:27:12.373 [info] [AgentClientServer] Cascade initializing for worksapce file:///home/el/.gemini/antigravity/playground/solar-photon
+2025-11-23 17:27:12.373 [info] [AgentClientServer] Starting server
+2025-11-23 17:27:12.376 [info] [AgentClientServer] Read HTML file, length: 127
+2025-11-23 17:27:12.376 [info] [AgentClientServer] Cascade server started on http://localhost:9093
+2025-11-23 17:27:12.376 [info] [AgentClientServer] Cascade server started on port 9093
+2025-11-23 17:27:15.161 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:27:18.163 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:27:21.161 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:27:24.167 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:27:27.039 [info] update#setState checking for updates
+2025-11-23 17:27:27.166 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:27:27.254 [info] update#setState available for download
+2025-11-23 17:27:30.163 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:27:33.172 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:27:36.164 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:27:39.170 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:27:42.170 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:27:45.167 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:27:48.173 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:27:51.169 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:27:54.176 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:27:57.176 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:27:58.589 [info] update#setState idle
+2025-11-23 17:28:00.169 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:28:03.177 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:28:06.173 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:28:09.178 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:28:12.180 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:28:15.175 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:28:18.179 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:28:20.134 [info] Extension host with pid 1617793 exited with code: 0, signal: unknown.
+2025-11-23 17:28:21.134 [error] Extension host with pid 1617793 still exists, forcefully killing it...
+2025-11-23 17:28:21.173 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:28:24.185 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:28:27.178 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:28:30.177 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:28:33.182 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:28:36.177 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:28:39.182 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:28:42.184 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:28:45.180 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:28:48.186 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:28:51.182 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:28:54.187 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:28:57.187 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:29:00.184 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:29:03.191 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:29:06.189 [error] Failed to fetch NUXes: HTTP error: 401
+2025-11-23 17:29:06.199 [info] Extension host with pid 1615466 exited with code: 0, signal: unknown.
+2025-11-23 17:29:07.201 [error] Extension host with pid 1615466 still exists, forcefully killing it...
+2025-11-23 18:01:17.204 [error] [File Watcher (universal)] restarting watcher after unexpected error: terminated by itself with code 0, signal: null (ETERM)
+2025-11-23 18:01:17.235 [error] [UtilityProcess type: ptyHost, pid: 1615733]: crashed with code 15 and reason 'killed'

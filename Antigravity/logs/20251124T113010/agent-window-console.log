@@ -1,0 +1,12 @@
+2025-11-24 11:32:51.420 [info] [Manager] Uncaught (in promise) Error: Window not found (undefined) (/opt/antigravity/resources/app/out/vs/code/electron-browser/workbench/workbench-jetski-agent.html:0)
+2025-11-24 11:32:51.421 [info] [Manager] Uncaught (in promise) Error: Window not found (undefined) (/opt/antigravity/resources/app/out/vs/code/electron-browser/workbench/workbench-jetski-agent.html:0)
+2025-11-24 11:32:51.458 [info] [Manager] Overwriting grammar scope name to file mapping for scope source.dart.
+Old grammar file: file:///opt/antigravity/resources/app/extensions/dart/syntaxes/dart.tmLanguage.json.
+New grammar file: file:///home/el/.antigravity/extensions/dart-code.dart-code-3.122.0-universal/syntaxes/dart.json (/opt/antigravity/resources/app/out/jetskiAgent/main.js:2798)
+2025-11-24 11:32:52.264 [info] [Manager] Overwriting grammar scope name to file mapping for scope source.dart.
+Old grammar file: file:///opt/antigravity/resources/app/extensions/dart/syntaxes/dart.tmLanguage.json.
+New grammar file: file:///home/el/.antigravity/extensions/dart-code.dart-code-3.122.0-universal/syntaxes/dart.json (/opt/antigravity/resources/app/out/jetskiAgent/main.js:2798)
+2025-11-24 11:37:08.977 [info] [Manager] Overwriting grammar scope name to file mapping for scope source.dart.
+Old grammar file: file:///opt/antigravity/resources/app/extensions/dart/syntaxes/dart.tmLanguage.json.
+New grammar file: file:///home/el/.antigravity/extensions/dart-code.dart-code-3.122.0-universal/syntaxes/dart.json (/opt/antigravity/resources/app/out/jetskiAgent/main.js:2798)
+2025-11-24 11:37:08.978 [info] [Manager] Uncaught (in promise) Error: Window not found (undefined) (/opt/antigravity/resources/app/out/vs/code/electron-browser/workbench/workbench-jetski-agent.html:0)

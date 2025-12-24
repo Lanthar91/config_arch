@@ -1,0 +1,51 @@
+# Mako notification daemon configuration
+
+# Appearance
+font=JetBrains Mono 11
+background-color=#1e1e2e
+text-color=#cdd6f4
+border-color=#89b4fa
+border-size=2
+border-radius=10
+padding=15
+margin=10
+
+# Icon settings
+icon-path=/usr/share/icons/Papirus-Dark
+icons=1
+max-icon-size=48
+
+# Notification behavior
+default-timeout=5000
+ignore-timeout=0
+
+# Position on screen
+anchor=top-right
+width=350
+height=150
+
+# Grouping
+group-by=app-name
+max-visible=3
+
+# Urgency levels
+[urgency=low]
+border-color=#94e2d5
+default-timeout=3000
+
+[urgency=normal]
+border-color=#89b4fa
+default-timeout=5000
+
+[urgency=critical]
+border-color=#f38ba8
+text-color=#f38ba8
+default-timeout=0
+ignore-timeout=1
+
+# App-specific rules
+[app-name="Spotify"]
+border-color=#1db954
+
+[app-name="Discord"]
+border-color=#5865f2

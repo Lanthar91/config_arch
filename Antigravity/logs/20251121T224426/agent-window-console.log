@@ -1,0 +1,2 @@
+2025-11-21 22:45:14.879 [info] [Manager] Uncaught (in promise) Error: Window not found (undefined) (/opt/antigravity/resources/app/out/vs/code/electron-browser/workbench/workbench-jetski-agent.html:0)
+2025-11-21 22:45:14.880 [info] [Manager] Uncaught (in promise) Error: Window not found (undefined) (/opt/antigravity/resources/app/out/vs/code/electron-browser/workbench/workbench-jetski-agent.html:0)

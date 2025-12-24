@@ -1,0 +1,92 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "ee48f49d8f34e139f293bec45be6ad85158a70958328009ff7981e51e2f2437a",
+    "telemetry.devDeviceId": "5254fca8-6477-471e-b99a-b506531914c5",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///home/el/Projects/note"
+            },
+            {
+                "folderUri": "file:///home/el/.gemini/antigravity/playground/solar-photon"
+            }
+        ],
+        "emptyWindows": [
+            {
+                "backupFolder": "1763750666563"
+            }
+        ]
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/el/.gemini/antigravity/playground/solar-photon": "__default__profile__",
+            "file:///home/el/Projects/note": "__default__profile__"
+        },
+        "emptyWindows": {
+            "1763750666563": "__default__profile__"
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///home/el/Projects/note",
+            "backupPath": "/home/el/.config/Antigravity/Backups/2cac9d3f13abc9d3ac74c140a85c35e9",
+            "uiState": {
+                "mode": 1,
+                "x": 1280,
+                "y": 0,
+                "width": 1888,
+                "height": 972
+            }
+        },
+        "openedWindows": []
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#1f1f1f",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#cccccc",
+            "background": "#1f1f1f",
+            "editorBackground": "#1f1f1f",
+            "titleBarBackground": "#181818",
+            "titleBarBorder": "#2b2b2b",
+            "activityBarBackground": "#181818",
+            "activityBarBorder": "#2b2b2b",
+            "sideBarBackground": "#181818",
+            "sideBarBorder": "#2b2b2b",
+            "statusBarBackground": "#181818",
+            "statusBarBorder": "#2b2b2b",
+            "statusBarNoFolderBackground": "#1f1f1f"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 42,
+            "sideBarWidth": 0,
+            "auxiliaryBarWidth": 300,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "jetski.agentManagerWindowClosed": true,
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 300,
+            "auxiliaryBarWidth": 300,
+            "workspaces": {
+                "bc79793c860e9d23a4e0ef8db7e083f8": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "117f73410e2e05b5ed111e0be3626582": {
+                    "sideBarVisible": false,
+                    "auxiliaryBarVisible": true
+                }
+            }
+        }
+    }
+}

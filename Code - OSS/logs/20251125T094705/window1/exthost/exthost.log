@@ -1,0 +1,24 @@
+2025-11-25 09:47:06.814 [info] Extension host with pid 4151858 started
+2025-11-25 09:47:06.830 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-11-25 09:47:06.852 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-11-25 09:47:06.899 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-11-25 09:47:06.905 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-11-25 09:47:06.944 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-11-25 09:47:07.022 [info] Eager extensions activated
+2025-11-25 09:47:07.065 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-11-25 09:47:07.067 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-11-25 09:47:59.598 [info] Extension host terminating: renderer closed the MessagePort
+2025-11-25 09:47:59.602 [info] Extension host with pid 4151858 exiting with code 0
+2025-11-25 09:48:00.505 [info] Extension host with pid 4167711 started
+2025-11-25 09:48:00.505 [info] Skipping acquiring lock for /home/el/.config/Code - OSS/User/workspaceStorage/08e6228e1569f8052433ed6103a7ef04.
+2025-11-25 09:48:00.559 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-11-25 09:48:00.586 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-11-25 09:48:00.624 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2025-11-25 09:48:00.631 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-11-25 09:48:00.677 [info] Eager extensions activated
+2025-11-25 09:48:00.678 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-11-25 09:48:00.679 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-11-25 09:48:05.762 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'api', root cause: vscode.github
+2025-11-25 09:49:59.869 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:markdown'
+2025-11-25 09:49:59.879 [info] ExtensionService#_doActivateExtension vscode.markdown-language-features, startup: false, activationEvent: 'onLanguage:markdown'
+2025-11-25 09:50:00.198 [info] ExtensionService#_doActivateExtension vscode.markdown-math, startup: false, activationEvent: 'api', root cause: vscode.markdown-language-features

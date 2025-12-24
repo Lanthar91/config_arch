@@ -1,0 +1,2 @@
+2025-11-24 11:30:11.905 [info] Revived process, old id 1763750666563-1 -> new id 1
+2025-11-24 11:30:12.360 [error] Failed to set sticky bit on /tmp/el-antigravity-zsh: Error: ENOENT: no such file or directory, chmod '/tmp/el-antigravity-zsh'

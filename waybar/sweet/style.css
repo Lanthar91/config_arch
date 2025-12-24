@@ -1,0 +1,162 @@
+/* Global styles */
+* {
+    font-family: "JetBrainsMono Nerd Font", "Fira Code", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+window#waybar {
+    background-color: rgba(20, 20, 30, 0.85); /* Sweet Dark background */
+    border-bottom: 2px solid rgba(200, 200, 200, 0.1);
+    color: #cdd6f4;
+    transition-property: background-color;
+    transition-duration: .5s;
+    border-radius: 12px;
+}
+
+window#waybar.hidden {
+    opacity: 0.2;
+}
+
+/* Tooltips */
+tooltip {
+    background: #1e1e2e;
+    border: 1px solid #cba6f7;
+    border-radius: 8px;
+}
+
+tooltip label {
+    color: #cdd6f4;
+}
+
+/* Workspaces (using niri/workspaces class as generic, adjust if needed) */
+#workspaces button {
+    padding: 0 5px;
+    background-color: transparent;
+    color: #ffffff;
+    border-radius: 8px;
+}
+
+#workspaces button:hover {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+#workspaces button.active {
+    background-color: #cba6f7; /* Sweet Purple */
+    color: #11111b;
+}
+
+#workspaces button.focused {
+    background-color: #cba6f7;
+    color: #11111b;
+}
+
+/* Common style for modules */
+#clock,
+#battery,
+#cpu,
+#memory,
+#disk,
+#temperature,
+#backlight,
+#network,
+#pulseaudio,
+#custom-media,
+#tray,
+#mode,
+#idle_inhibitor,
+#mpd,
+#custom-separator {
+    padding: 0 10px;
+    margin: 4px 2px;
+    color: #ffffff;
+    background-color: #313244; /* Base dark module bg */
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+/* Specific module coloring (Sweet Gradient vibes) */
+
+#clock {
+    background: linear-gradient(135deg, #cba6f7 0%, #f38ba8 100%);
+    color: #11111b;
+    margin-right: 8px;
+    margin-left: 8px;
+}
+
+#cpu {
+    background-color: #313244;
+    color: #f38ba8; /* Red/Pink */
+    border-bottom: 2px solid #f38ba8;
+}
+
+#memory {
+    background-color: #313244;
+    color: #fab387; /* Orange */
+    border-bottom: 2px solid #fab387;
+}
+
+#pulseaudio {
+    background-color: #313244;
+    color: #89b4fa; /* Blue */
+    border-bottom: 2px solid #89b4fa;
+}
+
+#pulseaudio.muted {
+    background-color: #313244;
+    color: #6c7086;
+    border-bottom: 2px solid #6c7086;
+}
+
+#network {
+    background-color: #313244;
+    color: #a6e3a1; /* Green */
+    border-bottom: 2px solid #a6e3a1;
+}
+
+#network.disconnected {
+    background-color: #f38ba8;
+    color: #11111b;
+}
+
+#battery {
+    background-color: #313244;
+    color: #94e2d5; /* Teal */
+    border-bottom: 2px solid #94e2d5;
+}
+
+#battery.charging, #battery.plugged {
+    color: #a6e3a1;
+    border-bottom: 2px solid #a6e3a1;
+}
+
+#battery.critical:not(.charging) {
+    background-color: #f38ba8;
+    color: #11111b;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+#tray {
+    background-color: #313244;
+    margin-left: 4px;
+}
+
+#custom-separator {
+    background: transparent;
+    color: #585b70;
+    border: none;
+    box-shadow: none;
+    padding: 0 2px;
+}
+
+@keyframes blink {
+    to {
+        background-color: #ffffff;
+        color: #000000;
+    }
+}

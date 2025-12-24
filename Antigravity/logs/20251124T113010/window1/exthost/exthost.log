@@ -1,0 +1,42 @@
+2025-11-24 11:30:11.815 [info] Extension host with pid 3090690 started
+2025-11-24 11:30:11.824 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: false, activationEvent: 'onCommand:antigravity.importVSCodeRecentWorkspaces', root cause: google.antigravity
+2025-11-24 11:30:11.829 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'onCommand:antigravity.importVSCodeRecentWorkspaces', root cause: google.antigravity
+2025-11-24 11:30:11.870 [info] ExtensionService#_doActivateExtension vscode.github, startup: false, activationEvent: '*'
+2025-11-24 11:30:11.935 [info] ExtensionService#_doActivateExtension google.antigravity, startup: false, activationEvent: 'onCommand:antigravity.importVSCodeRecentWorkspaces'
+2025-11-24 11:30:15.211 [info] Eager extensions activated
+2025-11-24 11:30:15.218 [info] ExtensionService#_doActivateExtension google.antigravity-browser-launcher, startup: false, activationEvent: 'onStartupFinished'
+2025-11-24 11:30:15.229 [info] ExtensionService#_doActivateExtension Google LLC.antigravity-dev-containers, startup: false, activationEvent: 'onStartupFinished'
+2025-11-24 11:30:15.233 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-11-24 11:30:15.235 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-11-24 11:30:56.731 [info] Extension host terminating: renderer closed the MessagePort
+2025-11-24 11:30:56.741 [info] Extension host with pid 3090690 exiting with code 0
+2025-11-24 11:30:57.823 [info] Extension host with pid 3106702 started
+2025-11-24 11:30:57.824 [info] Skipping acquiring lock for /home/el/.config/Antigravity/User/workspaceStorage/117f73410e2e05b5ed111e0be3626582.
+2025-11-24 11:30:57.836 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: false, activationEvent: '*', root cause: google.antigravity
+2025-11-24 11:30:57.841 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: '*', root cause: google.antigravity
+2025-11-24 11:30:57.885 [info] ExtensionService#_doActivateExtension vscode.github, startup: false, activationEvent: '*'
+2025-11-24 11:30:57.984 [info] ExtensionService#_doActivateExtension google.antigravity, startup: false, activationEvent: '*'
+2025-11-24 11:31:01.546 [info] ExtensionService#_doActivateExtension google.antigravity-browser-launcher, startup: false, activationEvent: 'onStartupFinished'
+2025-11-24 11:31:01.550 [info] Extension host terminating: renderer closed the MessagePort
+2025-11-24 11:31:01.557 [info] Extension host with pid 3106702 exiting with code 0
+2025-11-24 11:31:03.234 [info] Extension host with pid 3108189 started
+2025-11-24 11:31:03.234 [info] Skipping acquiring lock for /home/el/.config/Antigravity/User/workspaceStorage/117f73410e2e05b5ed111e0be3626582.
+2025-11-24 11:31:03.246 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: false, activationEvent: '*', root cause: google.antigravity
+2025-11-24 11:31:03.269 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: '*', root cause: google.antigravity
+2025-11-24 11:31:03.359 [info] ExtensionService#_doActivateExtension vscode.github, startup: false, activationEvent: '*'
+2025-11-24 11:31:03.452 [info] ExtensionService#_doActivateExtension google.antigravity, startup: false, activationEvent: '*'
+2025-11-24 11:31:04.320 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2025-11-24 11:31:06.792 [info] Eager extensions activated
+2025-11-24 11:31:06.812 [info] ExtensionService#_doActivateExtension google.antigravity-browser-launcher, startup: false, activationEvent: 'onStartupFinished'
+2025-11-24 11:31:06.819 [info] ExtensionService#_doActivateExtension Google LLC.antigravity-dev-containers, startup: false, activationEvent: 'onStartupFinished'
+2025-11-24 11:31:06.835 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-11-24 11:31:06.836 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-11-24 11:31:27.802 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-11-24 11:32:11.310 [info] ExtensionService#_doActivateExtension Dart-Code.dart-code, startup: false, activationEvent: 'onMcpCollection:dart-sdk-mcp-servers'
+2025-11-24 11:32:48.987 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:markdown'
+2025-11-24 11:32:48.996 [info] ExtensionService#_doActivateExtension vscode.markdown-language-features, startup: false, activationEvent: 'onLanguage:markdown'
+2025-11-24 11:33:02.737 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onTerminalQuickFixRequest:ms-vscode.npm-command'
+2025-11-24 11:35:14.480 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:typescript'
+2025-11-24 11:37:08.945 [info] ExtensionService#_doActivateExtension vscode.markdown-math, startup: false, activationEvent: 'api', root cause: vscode.markdown-language-features
+2025-11-24 12:42:04.528 [info] Extension host terminating: renderer closed the MessagePort
+2025-11-24 12:42:04.756 [info] Extension host with pid 3108189 exiting with code 0

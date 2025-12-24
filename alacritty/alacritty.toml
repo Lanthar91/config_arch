@@ -1,0 +1,45 @@
+# Alacritty IRIX Green Phosphor Theme
+# Classic green CRT terminal style
+
+[window]
+opacity = 0.95
+padding = { x = 10, y = 10 }
+decorations = "None"
+
+[font]
+normal = { family = "JetBrainsMono Nerd Font", style = "Regular" }
+bold = { family = "JetBrainsMono Nerd Font", style = "Bold" }
+italic = { family = "JetBrainsMono Nerd Font", style = "Italic" }
+size = 11.0
+
+[colors.primary]
+background = "#001100"
+foreground = "#00FF00"
+
+[colors.cursor]
+text = "#001100"
+cursor = "#00FF00"
+
+[colors.normal]
+black = "#002200"
+red = "#00FF00"
+green = "#00FF00"
+yellow = "#00FF00"
+blue = "#00CC00"
+magenta = "#00DD00"
+cyan = "#00FF00"
+white = "#00FF00"
+
+[colors.bright]
+black = "#004400"
+red = "#44FF44"
+green = "#44FF44"
+yellow = "#77FF77"
+blue = "#44FF44"
+magenta = "#55FF55"
+cyan = "#66FF66"
+white = "#AAFFAA"
+
+[cursor.style]
+shape = "Block"
+blinking = "On"

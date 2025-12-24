@@ -1,0 +1,22 @@
+<application>
+  <component name="DimensionService">
+    <location key="WELCOME_SCREEN.0.0.3200.1080" x="1730" y="325" />
+    <size key="GridCell.Tab.0.left.0.0.3200.1080" width="1806" height="37" />
+    <size key="GridCell.Tab.0.center.0.0.3200.1080" width="1806" height="37" />
+    <size key="GridCell.Tab.0.right.0.0.3200.1080" width="1806" height="37" />
+    <size key="GridCell.Tab.0.bottom.0.0.3200.1080" width="1806" height="37" />
+  </component>
+  <component name="WindowManager">
+    <frame x="1280" y="0" width="1888" height="972" />
+  </component>
+  <component name="WindowStateApplicationService">
+    <state x="1280" y="0" width="424" height="458" key="FileChooserDialogImpl" timestamp="1765881552951">
+      <screen x="0" y="0" width="3200" height="1080" />
+    </state>
+    <state x="1280" y="0" width="424" height="458" key="FileChooserDialogImpl/0.0.3200.1080" timestamp="1765881552951" />
+    <state x="1748" y="486" width="936" height="972" key="WELCOME_SCREEN" timestamp="1765880418389">
+      <screen x="0" y="0" width="3200" height="1080" />
+    </state>
+    <state x="1748" y="486" width="936" height="972" key="WELCOME_SCREEN/0.0.3200.1080" timestamp="1765880418389" />
+  </component>
+</application>

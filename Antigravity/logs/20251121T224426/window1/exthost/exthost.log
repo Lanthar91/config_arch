@@ -1,0 +1,16 @@
+2025-11-21 22:44:28.389 [info] Extension host with pid 4174231 started
+2025-11-21 22:44:28.420 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: false, activationEvent: 'onCommand:antigravity.importVSCodeRecentWorkspaces', root cause: google.antigravity
+2025-11-21 22:44:28.428 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'onCommand:antigravity.importVSCodeRecentWorkspaces', root cause: google.antigravity
+2025-11-21 22:44:28.469 [info] ExtensionService#_doActivateExtension vscode.github, startup: false, activationEvent: '*'
+2025-11-21 22:44:28.530 [info] ExtensionService#_doActivateExtension google.antigravity, startup: false, activationEvent: 'onCommand:antigravity.importVSCodeRecentWorkspaces'
+2025-11-21 22:44:30.106 [info] Eager extensions activated
+2025-11-21 22:44:30.112 [info] ExtensionService#_doActivateExtension google.antigravity-browser-launcher, startup: false, activationEvent: 'onStartupFinished'
+2025-11-21 22:44:30.115 [info] ExtensionService#_doActivateExtension Google LLC.antigravity-dev-containers, startup: false, activationEvent: 'onStartupFinished'
+2025-11-21 22:44:30.119 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-11-21 22:44:30.120 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-11-21 22:44:39.605 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-11-21 22:44:39.616 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-11-21 22:44:39.670 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-11-21 22:44:39.714 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-11-21 22:45:49.422 [info] Extension host terminating: renderer closed the MessagePort
+2025-11-21 22:45:49.445 [info] Extension host with pid 4174231 exiting with code 0

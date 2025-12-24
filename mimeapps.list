@@ -1,0 +1,10 @@
+[Added Associations]
+video/webm=vlc.desktop;firefox.desktop;
+application/xml=org.x.editor.desktop;
+application/vnd.microsoft.portable-executable=xarchiver.desktop;
+audio/mpeg=audacity.desktop;
+image/png=swayimg.desktop;
+image/jpeg=swayimg.desktop;
+
+[Default Applications]
+application/vnd.microsoft.portable-executable=xarchiver.desktop

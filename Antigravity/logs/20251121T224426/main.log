@@ -1,0 +1,29 @@
+2025-11-21 22:44:26.394 [info] Using Cloud Code URL: https://daily-cloudcode-pa.sandbox.googleapis.com
+2025-11-21 22:44:26.397 [info] [BrowserOnboardingClientMainService] Starting browser onboarding server
+2025-11-21 22:44:26.463 [error] Error initializing AntigravityAuthMainService: No OAuth token available. User must be logged in.
+2025-11-21 22:44:26.471 [info] update#setState idle
+2025-11-21 22:44:26.474 [info] [BrowserOnboardingClientServer] Browser onboarding server started on http://localhost:37997
+2025-11-21 22:44:26.474 [info] [CascadeMonitoringServer] Monitoring server started on http://localhost:9101/antigravity
+2025-11-21 22:44:26.640 [info] Started initializing default profile extensions in extensions installation folder. file:///home/el/.antigravity/extensions
+2025-11-21 22:44:26.659 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/el/.antigravity/extensions
+2025-11-21 22:44:29.785 [info] Pruning 0 of 0 trajectory summaries
+2025-11-21 22:44:30.169 [info] [AgentClientServer] Cascade initializing for worksapce 
+2025-11-21 22:44:30.170 [info] [AgentClientServer] Starting server
+2025-11-21 22:44:30.172 [info] [AgentClientServer] Read HTML file, length: 127
+2025-11-21 22:44:30.173 [info] [AgentClientServer] Cascade server started on http://localhost:9092
+2025-11-21 22:44:30.173 [info] [AgentClientServer] Cascade server started on port 9092
+2025-11-21 22:44:56.470 [info] update#setState checking for updates
+2025-11-21 22:44:56.675 [info] update#setState available for download
+2025-11-21 22:45:15.827 [info] Extension host with pid 4188172 exited with code: 0, signal: unknown.
+2025-11-21 22:45:17.328 [info] Pruning 0 of 0 trajectory summaries
+2025-11-21 22:45:18.817 [info] [AgentClientServer] Cascade initializing for worksapce file:///home/el/.gemini/antigravity/playground/solar-photon
+2025-11-21 22:45:18.818 [info] [AgentClientServer] Starting server
+2025-11-21 22:45:18.821 [info] [AgentClientServer] Read HTML file, length: 127
+2025-11-21 22:45:18.821 [info] [AgentClientServer] Cascade server started on http://localhost:9090
+2025-11-21 22:45:18.821 [info] [AgentClientServer] Cascade server started on port 9090
+2025-11-21 22:45:49.445 [info] Extension host with pid 4174231 exited with code: 0, signal: unknown.
+2025-11-21 22:45:50.449 [error] Extension host with pid 4174231 still exists, forcefully killing it...
+2025-11-21 22:45:51.950 [info] Extension host with pid 4188222 exited with code: 0, signal: unknown.
+2025-11-21 22:45:52.949 [error] Extension host with pid 4188222 still exists, forcefully killing it...
+2025-11-23 18:01:17.230 [error] [File Watcher (universal)] restarting watcher after unexpected error: terminated by itself with code 0, signal: null (ETERM)
+2025-11-23 18:01:17.237 [error] [UtilityProcess type: ptyHost, pid: 4174604]: crashed with code 15 and reason 'killed'

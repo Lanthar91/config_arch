@@ -1,0 +1,107 @@
+/* --- Общие настройки --- */
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "JetBrains Mono Nerd Font", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    min-height: 0;
+}
+
+/* --- Сам бар --- */
+window#waybar {
+    /* Глубокий темный фон, почти черный, с небольшой прозрачностью */
+    background-color: rgba(5, 5, 10, 0.95);
+    /* Если композитор поддерживает blur, будет круто */
+    border-radius: 15px;
+    color: #ffffff;
+    transition-property: background-color;
+    transition-duration: .5s;
+}
+
+/* --- Базовый стиль для всех модулей --- */
+/* Делаем их округлыми "пилюлями" */
+#workspaces,
+#clock,
+#cpu,
+#memory,
+#battery,
+#network,
+#pulseaudio,
+#tray,
+#custom-separator {
+    background-color: rgba(40, 44, 52, 0.6); /* Немного светлее фона бара */
+    padding: 4px 12px;
+    margin: 4px 2px;
+    border-radius: 12px; /* Сильное скругление */
+    border: 2px solid transparent; /* Место под будущую обводку */
+    box-shadow: 0 2px 4px rgba(0,0,0, 0.3); /* Легкая тень для объема */
+}
+
+/* --- Воркспейсы --- */
+#workspaces button {
+    padding: 0 6px;
+    background-color: transparent;
+    color: #abb2bf; /* Серый для неактивных */
+    border-radius: 12px;
+}
+
+#workspaces button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+}
+
+/* АКТИВНЫЙ Воркспейс - Главная "конфета" */
+#workspaces button.active {
+    color: #ffffff;
+    /* Тот самый Sweet-градиент: от мадженты к синему */
+    background: linear-gradient(45deg, #c678dd, #56b6c2);
+    /* Небольшое свечение */
+    box-shadow: 0 0 8px 2px rgba(198, 120, 221, 0.4);
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+/* --- Часы --- */
+/* Выделим их ярко-розовой обводкой */
+#clock {
+    color: #c678dd;
+    border: 2px solid #c678dd;
+    background-color: rgba(198, 120, 221, 0.1); /* Легкий розовый фон */
+}
+
+/* --- Системные датчики (CPU, RAM) --- */
+/* Выделим их голубым (Cyan) */
+#cpu, #memory {
+    color: #56b6c2;
+    border-bottom: 2px solid #56b6c2; /* Только подчеркивание, чтобы не перегружать */
+}
+
+/* --- Правая часть (Звук, Сеть, Батарея) --- */
+#pulseaudio, #network, #battery {
+    color: #e5c07b; /* Желтоватый для разнообразия */
+}
+
+/* Батарея меняет цвет когда разряжается */
+#battery.charging, #battery.plugged {
+    color: #98c379; /* Зеленый */
+    border-color: #98c379;
+}
+
+#battery.critical:not(.charging) {
+    background-color: #e06c75; /* Красный фон при критическом разряде */
+    color: #ffffff;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+/* --- Разделитель --- */
+#custom-separator {
+    background-color: transparent;
+    color: #5c6370; /* Тусклый серый */
+    box-shadow: none;
+    padding: 0 4px;
+}

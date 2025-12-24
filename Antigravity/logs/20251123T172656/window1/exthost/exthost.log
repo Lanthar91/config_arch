@@ -1,0 +1,40 @@
+2025-11-23 17:27:01.704 [info] Extension host with pid 1615466 started
+2025-11-23 17:27:01.717 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: false, activationEvent: 'onCommand:antigravity.importVSCodeRecentWorkspaces', root cause: google.antigravity
+2025-11-23 17:27:01.723 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'onCommand:antigravity.importVSCodeRecentWorkspaces', root cause: google.antigravity
+2025-11-23 17:27:01.764 [info] ExtensionService#_doActivateExtension vscode.github, startup: false, activationEvent: '*'
+2025-11-23 17:27:01.824 [info] ExtensionService#_doActivateExtension google.antigravity, startup: false, activationEvent: 'onCommand:antigravity.importVSCodeRecentWorkspaces'
+2025-11-23 17:27:02.823 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2025-11-23 17:27:05.317 [info] Eager extensions activated
+2025-11-23 17:27:05.323 [info] ExtensionService#_doActivateExtension google.antigravity-browser-launcher, startup: false, activationEvent: 'onStartupFinished'
+2025-11-23 17:27:05.334 [info] ExtensionService#_doActivateExtension Google LLC.antigravity-dev-containers, startup: false, activationEvent: 'onStartupFinished'
+2025-11-23 17:27:05.338 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-11-23 17:27:05.340 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-11-23 17:27:34.885 [error] Error: ENOENT: no such file or directory, rename '/home/el/.gemini/antigravity/user_settings.pb.tmp' -> '/home/el/.gemini/antigravity/user_settings.pb'
+	at async Object.rename (node:internal/original-fs/promises:784:10)
+	at async qhe (file:///opt/antigravity/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:5308)
+	at async Qhe.setAntigravitySettings (file:///opt/antigravity/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:6158)
+	at async m.updateUserSettings (/opt/antigravity/resources/app/extensions/antigravity/dist/extension.js:2:816994)
+2025-11-23 17:28:46.217 [error] ChromeInstallationError: Chrome installation not found. Please install Google Chrome at https://www.google.com/chrome/ or set a custom Chrome binary path in the browser section of the Antigravity user settings.
+	at /opt/antigravity/resources/app/extensions/antigravity-browser-launcher/dist/extension.js:1:9151
+	at j (/opt/antigravity/resources/app/extensions/antigravity-browser-launcher/dist/extension.js:1:9556)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5) browserLauncher.launchBrowser {"value":"google.antigravity-browser-launcher","_lower":"google.antigravity-browser-launcher"}
+2025-11-23 17:28:46.219 [error] ConnectError: [unknown] Failed to smart open browser: failed to create browser context: failed to create browser instance: failed to launch browser and get CDP endpoint: failed to start browser: unknown: Failed to launch browser: Chrome installation not found. Please install Google Chrome at https://www.google.com/chrome/ or set a custom Chrome binary path in the browser section of the Antigravity user settings.
+	at c (/opt/antigravity/resources/app/extensions/antigravity/dist/extension.js:2:3005599)
+	at l (/opt/antigravity/resources/app/extensions/antigravity/dist/extension.js:2:3005995)
+	at next (/opt/antigravity/resources/app/extensions/antigravity/dist/extension.js:2:1727377)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async /opt/antigravity/resources/app/extensions/antigravity/dist/extension.js:2:239520
+	at async /opt/antigravity/resources/app/extensions/antigravity/dist/extension.js:2:239377
+	at async Object.unary (/opt/antigravity/resources/app/extensions/antigravity/dist/extension.js:2:1725715)
+	at async Object.smartOpenBrowser (/opt/antigravity/resources/app/extensions/antigravity/dist/extension.js:2:2170151)
+	at async /opt/antigravity/resources/app/extensions/antigravity/dist/extension.js:2:178028
+	at async oy.h (file:///opt/antigravity/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:113:44428) antigravity.openBrowser {"value":"google.antigravity","_lower":"google.antigravity"}
+2025-11-23 17:28:47.217 [error] Error: command 'antigravity.showBrowserOnboardingFullScreenView' not found
+    at pfi.n (vscode-file://vscode-app/opt/antigravity/resources/app/out/vs/workbench/workbench.desktop.main.js:4026:5737)
+    at pfi.executeCommand (vscode-file://vscode-app/opt/antigravity/resources/app/out/vs/workbench/workbench.desktop.main.js:4026:5669)
+2025-11-23 17:28:47.219 [error] ChromeInstallationError: Chrome installation not found. Please install Google Chrome at https://www.google.com/chrome/ or set a custom Chrome binary path in the browser section of the Antigravity user settings.
+	at /opt/antigravity/resources/app/extensions/antigravity-browser-launcher/dist/extension.js:1:9151
+	at j (/opt/antigravity/resources/app/extensions/antigravity-browser-launcher/dist/extension.js:1:9556)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-23 17:29:06.183 [info] Extension host terminating: renderer closed the MessagePort
+2025-11-23 17:29:06.199 [info] Extension host with pid 1615466 exiting with code 0

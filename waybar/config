@@ -1,0 +1,138 @@
+[
+    {
+        "name": "top-bar-irix",
+        "layer": "top",
+        "position": "top",
+        "height": 36,
+        "spacing": 0,
+
+        "modules-left": ["niri/workspaces"],
+        "modules-center": ["clock"],
+        "modules-right": ["niri/language", "pulseaudio", "tray"],
+
+        "niri/workspaces": {
+            "format": "{icon}",
+            "format-icons": {
+                "1": "1",
+                "2": "2",
+                "3": "3",
+                "4": "4",
+                "5": "5",
+                "6": "6",
+                "7": "7",
+                "8": "8",
+                "9": "9"
+            },
+            "all-outputs": true,
+            "on-scroll-up": "niri msg action focus-column-left",
+            "on-scroll-down": "niri msg action focus-column-right"
+        },
+
+        "clock": {
+            "format": "{:%a %d %b %Y  %H:%M:%S}",
+            "interval": 1,
+            "tooltip-format": "<tt><small>{calendar}</small></tt>"
+        },
+
+        "niri/language": {
+            "format": "KB:{}",
+            "tooltip-format": "Keyboard: {long}"
+        },
+
+        "pulseaudio": {
+            "format": "VOL {volume}%",
+            "format-muted": "MUTE",
+            "on-click": "pavucontrol"
+        },
+
+        "tray": {
+            "icon-size": 20,
+            "spacing": 4
+        }
+    },
+
+    {
+        "name": "bottom-bar-irix",
+        "layer": "top",
+        "position": "bottom",
+        "height": 32,
+        "spacing": 0,
+
+        "modules-left": ["custom/cpu", "custom/ram", "custom/swap", "custom/temp"],
+        "modules-center": ["wlr/taskbar"],
+        "modules-right": ["custom/net-down", "custom/net-up", "custom/disk-read", "custom/disk-write", "custom/procs"],
+
+        "custom/cpu": {
+            "exec": "~/.config/waybar/scripts/cpu_bars.sh",
+            "return-type": "json",
+            "interval": 1,
+            "on-click": "fuzzel",
+            "tooltip": true
+        },
+
+        "custom/ram": {
+            "exec": "~/.config/waybar/scripts/ram_bar.sh",
+            "return-type": "json",
+            "interval": 1,
+            "tooltip": true
+        },
+
+        "custom/swap": {
+            "exec": "~/.config/waybar/scripts/swap_bar.sh",
+            "return-type": "json",
+            "interval": 1,
+            "tooltip": true
+        },
+
+        "custom/temp": {
+            "exec": "~/.config/waybar/scripts/temp_bar.sh",
+            "return-type": "json",
+            "interval": 2,
+            "tooltip": true
+        },
+
+        "custom/net-down": {
+            "exec": "~/.config/waybar/scripts/net_down.sh",
+            "return-type": "json",
+            "interval": 1,
+            "tooltip": true
+        },
+
+        "custom/net-up": {
+            "exec": "~/.config/waybar/scripts/net_up.sh",
+            "return-type": "json",
+            "interval": 1,
+            "tooltip": true
+        },
+
+        "custom/disk-read": {
+            "exec": "~/.config/waybar/scripts/disk_read.sh",
+            "return-type": "json",
+            "interval": 1,
+            "tooltip": true
+        },
+
+        "custom/disk-write": {
+            "exec": "~/.config/waybar/scripts/disk_write.sh",
+            "return-type": "json",
+            "interval": 1,
+            "tooltip": true
+        },
+
+        "custom/procs": {
+            "exec": "~/.config/waybar/scripts/procs.sh",
+            "return-type": "json",
+            "interval": 2,
+            "tooltip": true
+        },
+
+        "wlr/taskbar": {
+            "format": "{icon}",
+            "icon-size": 28,
+            "tooltip-format": "{title}",
+            "on-click": "activate",
+            "on-click-middle": "close",
+            "all-outputs": false
+        }
+    }
+]

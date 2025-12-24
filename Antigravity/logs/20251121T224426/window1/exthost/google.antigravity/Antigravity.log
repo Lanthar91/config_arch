@@ -1,0 +1,19 @@
+2025-11-21 22:44:29.282 [info] 2025/11/21 22:44:29 maxprocs: Leaving GOMAXPROCS=8: CPU quota undefined
+2025-11-21 22:44:29.307 [info] I1121 22:44:29.306893 4174633 main.go:183] Setting GOMAXPROCS to 4
+2025-11-21 22:44:29.307 [info] I1121 22:44:29.307501 4174633 main.go:294] Starting language server process with pid 4174633
+2025-11-21 22:44:29.307 [info] I1121 22:44:29.307529 4174633 server.go:228] Language server will attempt to listen on host 127.0.0.1
+2025-11-21 22:44:29.307 [info] I1121 22:44:29.307626 4174633 server.go:235] Language server listening on random port at 40175 for HTTPS
+2025-11-21 22:44:29.307 [info] I1121 22:44:29.307644 4174633 server.go:242] Language server listening on random port at 34031 for HTTP
+2025-11-21 22:44:29.678 [info] I1121 22:44:29.678026 4174633 server.go:326] Created extension server client at port 34399
+2025-11-21 22:44:29.716 [info] W1121 22:44:29.716117 4174633 log_context.go:106] Cache(userInfo): Singleflight refresh failed: You are not logged into Antigravity.
+2025-11-21 22:44:29.721 [info] I1121 22:44:29.720759 4174633 server.go:343] initialized server successfully
+2025-11-21 22:44:29.721 [info] W1121 22:44:29.721370 4174633 log_context.go:106] Cache(userInfo): Singleflight refresh failed: You are not logged into Antigravity.
+2025-11-21 22:44:29.740 [info] (Antigravity) 2025-11-21 22:44:29.739 [INFO]: Language server started
+2025-11-21 22:44:29.763 [info] I1121 22:44:29.763478 4174633 log_context.go:106] Removing OAuth token info
+2025-11-21 22:44:29.782 [info] 2025/11/21 22:44:29 http: TLS handshake error from 127.0.0.1:49004: EOF
+2025-11-21 22:44:29.791 [info] (Antigravity) 2025-11-21 22:44:29.790 [INFO]: LS lspClient started successfully
+2025-11-21 22:44:30.091 [info] W1121 22:44:30.090006 4174633 log_context.go:106] Cache(availableModels): Singleflight refresh failed: failed to get load code assist response: You are not logged into Antigravity.
+2025-11-21 22:44:30.091 [info] E1121 22:44:30.090029 4174633 interceptor.go:74] /exa.language_server_pb.LanguageServerService/GetCommandModelConfigs (unknown): failed to get load code assist response: You are not logged into Antigravity.
+2025-11-21 22:44:30.096 [info] I1121 22:44:30.096097 4174633 log_context.go:106] Removing OAuth token info
+2025-11-21 22:44:30.150 [info] W1121 22:44:30.138599 4174633 log_context.go:106] Cache(userInfo): Singleflight refresh failed: You are not logged into Antigravity.
+2025-11-21 22:44:30.150 [info] E1121 22:44:30.138634 4174633 interceptor.go:74] /exa.language_server_pb.LanguageServerService/GetUserStatus (unknown): You are not logged into Antigravity.

@@ -1,0 +1,4 @@
+ANTHROPIC_API_KEY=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
+SYNC_FOLDER=/home/el/NotesSync/raw
+PROCESSED_FOLDER=/home/el/NotesSync/processed
+DB_PATH=/home/el/notes.db

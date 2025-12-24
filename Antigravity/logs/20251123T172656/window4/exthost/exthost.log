@@ -1,0 +1,19 @@
+2025-11-23 17:27:09.180 [info] Extension host with pid 1617793 started
+2025-11-23 17:27:09.180 [info] Skipping acquiring lock for /home/el/.config/Antigravity/User/workspaceStorage/bc79793c860e9d23a4e0ef8db7e083f8.
+2025-11-23 17:27:09.206 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: google.antigravity
+2025-11-23 17:27:09.216 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*', root cause: google.antigravity
+2025-11-23 17:27:09.254 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-11-23 17:27:09.307 [info] ExtensionService#_doActivateExtension google.antigravity, startup: true, activationEvent: '*'
+2025-11-23 17:27:09.864 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2025-11-23 17:27:12.298 [info] Eager extensions activated
+2025-11-23 17:27:12.304 [info] ExtensionService#_doActivateExtension google.antigravity-browser-launcher, startup: false, activationEvent: 'onStartupFinished'
+2025-11-23 17:27:12.309 [info] ExtensionService#_doActivateExtension Google LLC.antigravity-dev-containers, startup: false, activationEvent: 'onStartupFinished'
+2025-11-23 17:27:12.316 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-11-23 17:27:12.318 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-11-23 17:27:34.889 [error] Error: ENOENT: no such file or directory, rename '/home/el/.gemini/antigravity/user_settings.pb.tmp' -> '/home/el/.gemini/antigravity/user_settings.pb'
+	at async Object.rename (node:internal/original-fs/promises:784:10)
+	at async qhe (file:///opt/antigravity/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:5308)
+	at async Qhe.setAntigravitySettings (file:///opt/antigravity/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:6158)
+	at async m.updateUserSettings (/opt/antigravity/resources/app/extensions/antigravity/dist/extension.js:2:816994)
+2025-11-23 17:28:20.118 [info] Extension host terminating: renderer closed the MessagePort
+2025-11-23 17:28:20.133 [info] Extension host with pid 1617793 exiting with code 0

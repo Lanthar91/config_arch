@@ -1,0 +1,1 @@
+2025-11-25 10:38:50.380 [error] Failed to set sticky bit on /tmp/el-code-oss-zsh: Error: ENOENT: no such file or directory, chmod '/tmp/el-code-oss-zsh'

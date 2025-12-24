@@ -1,0 +1,4 @@
+2025-11-23 17:28:46.221 [info] Launching browser...
+2025-11-23 17:28:46.221 [info] No Chrome with CDP found on port 9222. Safe to launch Chrome.
+2025-11-23 17:28:46.221 [info] Chrome installation not found. Please install Google Chrome at https://www.google.com/chrome/ or set a custom Chrome binary path in the browser section of the Antigravity user settings.
+2025-11-23 17:28:46.221 [info] Failed to launch browser: Chrome installation not found. Please install Google Chrome at https://www.google.com/chrome/ or set a custom Chrome binary path in the browser section of the Antigravity user settings.

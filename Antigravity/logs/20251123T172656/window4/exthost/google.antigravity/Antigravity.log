@@ -1,0 +1,14 @@
+2025-11-23 17:27:09.755 [info] 2025/11/23 17:27:09 maxprocs: Leaving GOMAXPROCS=8: CPU quota undefined
+2025-11-23 17:27:09.783 [info] I1123 17:27:09.783514 1618209 main.go:183] Setting GOMAXPROCS to 4
+2025-11-23 17:27:09.784 [info] I1123 17:27:09.784086 1618209 main.go:294] Starting language server process with pid 1618209
+2025-11-23 17:27:09.784 [info] I1123 17:27:09.784107 1618209 server.go:228] Language server will attempt to listen on host 127.0.0.1
+2025-11-23 17:27:09.784 [info] I1123 17:27:09.784196 1618209 server.go:235] Language server listening on random port at 44215 for HTTPS
+2025-11-23 17:27:09.784 [info] I1123 17:27:09.784216 1618209 server.go:242] Language server listening on random port at 33841 for HTTP
+2025-11-23 17:27:10.134 [info] I1123 17:27:10.134629 1618209 server.go:326] Created extension server client at port 38639
+2025-11-23 17:27:10.144 [info] W1123 17:27:10.143838 1618209 log_context.go:106] Cache(userInfo): Singleflight refresh failed: You are not logged into Antigravity.
+2025-11-23 17:27:10.147 [info] I1123 17:27:10.147477 1618209 server.go:343] initialized server successfully
+2025-11-23 17:27:10.149 [info] W1123 17:27:10.148060 1618209 log_context.go:106] Cache(userInfo): Singleflight refresh failed: You are not logged into Antigravity.
+2025-11-23 17:27:10.165 [info] (Antigravity) 2025-11-23 17:27:10.164 [INFO]: Language server started
+2025-11-23 17:27:10.205 [info] 2025/11/23 17:27:10 http: TLS handshake error from 127.0.0.1:43908: EOF
+2025-11-23 17:27:10.205 [info] 2025/11/23 17:27:10 http: TLS handshake error from 127.0.0.1:43896: EOF
+2025-11-23 17:27:10.231 [info] (Antigravity) 2025-11-23 17:27:10.231 [INFO]: LS lspClient started successfully

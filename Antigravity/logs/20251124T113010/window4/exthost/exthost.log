@@ -1,0 +1,14 @@
+2025-11-24 11:32:52.385 [info] Extension host with pid 3139431 started
+2025-11-24 11:32:52.385 [info] Skipping acquiring lock for /home/el/.config/Antigravity/User/workspaceStorage/bc79793c860e9d23a4e0ef8db7e083f8.
+2025-11-24 11:32:52.404 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: google.antigravity
+2025-11-24 11:32:52.416 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*', root cause: google.antigravity
+2025-11-24 11:32:52.457 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-11-24 11:32:52.511 [info] ExtensionService#_doActivateExtension google.antigravity, startup: true, activationEvent: '*'
+2025-11-24 11:32:53.196 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2025-11-24 11:32:55.382 [info] Eager extensions activated
+2025-11-24 11:32:55.386 [info] ExtensionService#_doActivateExtension google.antigravity-browser-launcher, startup: false, activationEvent: 'onStartupFinished'
+2025-11-24 11:32:55.389 [info] ExtensionService#_doActivateExtension Google LLC.antigravity-dev-containers, startup: false, activationEvent: 'onStartupFinished'
+2025-11-24 11:32:55.393 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-11-24 11:32:55.395 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-11-24 11:32:56.059 [info] Extension host terminating: renderer closed the MessagePort
+2025-11-24 11:32:56.069 [info] Extension host with pid 3139431 exiting with code 0

@@ -1,0 +1,15 @@
+2025-11-23 17:27:02.558 [info] 2025/11/23 17:27:02 maxprocs: Leaving GOMAXPROCS=8: CPU quota undefined
+2025-11-23 17:27:02.584 [info] I1123 17:27:02.584569 1615942 main.go:183] Setting GOMAXPROCS to 4
+2025-11-23 17:27:02.585 [info] I1123 17:27:02.585027 1615942 main.go:294] Starting language server process with pid 1615942
+2025-11-23 17:27:02.585 [info] I1123 17:27:02.585048 1615942 server.go:228] Language server will attempt to listen on host 127.0.0.1
+2025-11-23 17:27:02.585 [info] I1123 17:27:02.585158 1615942 server.go:235] Language server listening on random port at 41257 for HTTPS
+2025-11-23 17:27:02.585 [info] I1123 17:27:02.585177 1615942 server.go:242] Language server listening on random port at 46393 for HTTP
+2025-11-23 17:27:02.994 [info] I1123 17:27:02.992533 1615942 server.go:326] Created extension server client at port 42597
+2025-11-23 17:27:02.999 [info] W1123 17:27:02.999440 1615942 log_context.go:106] Cache(userInfo): Singleflight refresh failed: You are not logged into Antigravity.
+2025-11-23 17:27:03.002 [info] I1123 17:27:03.002171 1615942 server.go:343] initialized server successfully
+2025-11-23 17:27:03.003 [info] W1123 17:27:03.002714 1615942 log_context.go:106] Cache(userInfo): Singleflight refresh failed: You are not logged into Antigravity.
+2025-11-23 17:27:03.020 [info] (Antigravity) 2025-11-23 17:27:03.019 [INFO]: Language server started
+2025-11-23 17:27:03.099 [info] (Antigravity) 2025-11-23 17:27:03.099 [INFO]: LS lspClient started successfully
+2025-11-23 17:27:05.770 [info] W1123 17:27:05.770549 1615942 client.go:132] failed to set auth token: Auth token is invalid: &{ya29.a0ATi6K2vFjjT4k-TALeu44TtK2hXg-0WtQuf3_iqsht60WVzqHUZbxRIHPyyawnDXEIe3lA84wLJSQI5P_l0Z0zMszqCs5qncmxCVUYTl1WdpoMqs0VbXEg3EgJLfZOXPijCffzMwcC_j5K-x5-I3iD5b6aCaSX0ibuALH8k7X8RKtGrODhup9OhMcfMFBUB5aBwnBTmZhuRlaCgYKATQSARUSFQHGX2MiZ5g3cx8F4zM7WIOi01rEmQ0211 Bearer 1//0cxuwQ7ST7YEACgYIARAAGAwSNwF-L9Ire3M4UFusbVjCLb0xs1AT-sTcaOW49tYDjoBFavUJNFGVi-_odbzESRU1xbkB38Am0Lo 2025-11-21 19:45:07 +0000 UTC 0 <nil> 0}
+2025-11-23 17:27:05.770 [info] W1123 17:27:05.770566 1615942 client.go:132] failed to set auth token: Auth token is invalid: &{ya29.a0ATi6K2vFjjT4k-TALeu44TtK2hXg-0WtQuf3_iqsht60WVzqHUZbxRIHPyyawnDXEIe3lA84wLJSQI5P_l0Z0zMszqCs5qncmxCVUYTl1WdpoMqs0VbXEg3EgJLfZOXPijCffzMwcC_j5K-x5-I3iD5b6aCaSX0ibuALH8k7X8RKtGrODhup9OhMcfMFBUB5aBwnBTmZhuRlaCgYKATQSARUSFQHGX2MiZ5g3cx8F4zM7WIOi01rEmQ0211 Bearer 1//0cxuwQ7ST7YEACgYIARAAGAwSNwF-L9Ire3M4UFusbVjCLb0xs1AT-sTcaOW49tYDjoBFavUJNFGVi-_odbzESRU1xbkB38Am0Lo 2025-11-21 19:45:07 +0000 UTC 0 <nil> 0}
+2025-11-23 17:28:46.218 [info] E1123 17:28:46.218066 1615942 interceptor.go:74] /exa.language_server_pb.LanguageServerService/SmartOpenBrowser (unknown): Failed to smart open browser: failed to create browser context: failed to create browser instance: failed to launch browser and get CDP endpoint: failed to start browser: unknown: Failed to launch browser: Chrome installation not found. Please install Google Chrome at https://www.google.com/chrome/ or set a custom Chrome binary path in the browser section of the Antigravity user settings.

@@ -1,0 +1,256 @@
+/* IRIX/CDE Styled Waybar */
+/* Classic SGI workstation aesthetic */
+
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "Monospace", "Fixed", monospace;
+    font-size: 12px;
+    font-weight: bold;
+    min-height: 0;
+}
+
+/* Top Bar - IRIX Style */
+#waybar.top-bar-irix {
+    background: #8B8B8B;
+    background: linear-gradient(180deg, #A0A0A0 0%, #8B8B8B 100%);
+    color: #000000;
+    border-bottom: 2px solid;
+    border-bottom-color: #696969;
+}
+
+/* Bottom Bar - System Monitor */
+#waybar.bottom-bar-irix {
+    background: #8B8B8B;
+    background: linear-gradient(180deg, #A0A0A0 0%, #8B8B8B 100%);
+    color: #000000;
+    border-top: 2px solid;
+    border-top-color: #FFFFFF;
+}
+
+/* Beveled Raised Effect (for buttons) */
+.beveled-raised {
+    border-style: solid;
+    border-width: 2px;
+    border-top-color: #FFFFFF;
+    border-left-color: #FFFFFF;
+    border-right-color: #505050;
+    border-bottom-color: #505050;
+    background: linear-gradient(135deg, #A9A9A9 0%, #8B8B8B 100%);
+}
+
+/* Beveled Inset Effect (for pressed buttons) */
+.beveled-inset {
+    border-style: solid;
+    border-width: 2px;
+    border-top-color: #505050;
+    border-left-color: #505050;
+    border-right-color: #FFFFFF;
+    border-bottom-color: #FFFFFF;
+    background: linear-gradient(135deg, #707070 0%, #8B8B8B 100%);
+}
+
+/* Workspaces - Chunky Buttons */
+#workspaces {
+    margin: 2px 4px;
+}
+
+#workspaces button {
+    padding: 4px 12px;
+    margin: 0 2px;
+    background: linear-gradient(135deg, #A9A9A9 0%, #8B8B8B 100%);
+    color: #000000;
+    border-style: solid;
+    border-width: 2px;
+    border-top-color: #FFFFFF;
+    border-left-color: #FFFFFF;
+    border-right-color: #505050;
+    border-bottom-color: #505050;
+    transition: none;
+}
+
+#workspaces button:hover {
+    background: linear-gradient(135deg, #B8B8B8 0%, #9B9B9B 100%);
+}
+
+#workspaces button.active {
+    background: linear-gradient(135deg, #707070 0%, #8B8B8B 100%);
+    border-top-color: #505050;
+    border-left-color: #505050;
+    border-right-color: #FFFFFF;
+    border-bottom-color: #FFFFFF;
+    color: #FFFFFF;
+}
+
+/* Clock - Big Beveled Button */
+#clock {
+    padding: 4px 20px;
+    margin: 2px 8px;
+    background: linear-gradient(135deg, #A9A9A9 0%, #8B8B8B 100%);
+    color: #000000;
+    border-style: solid;
+    border-width: 3px;
+    border-top-color: #FFFFFF;
+    border-left-color: #FFFFFF;
+    border-right-color: #404040;
+    border-bottom-color: #404040;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Keyboard Language Indicator */
+#language {
+    padding: 4px 12px;
+    margin: 2px 4px;
+    background: linear-gradient(135deg, #A9A9A9 0%, #8B8B8B 100%);
+    color: #000000;
+    border-style: solid;
+    border-width: 2px;
+    border-top-color: #FFFFFF;
+    border-left-color: #FFFFFF;
+    border-right-color: #505050;
+    border-bottom-color: #505050;
+    font-weight: bold;
+}
+
+/* Volume */
+#pulseaudio {
+    padding: 4px 12px;
+    margin: 2px 4px;
+    background: linear-gradient(135deg, #A9A9A9 0%, #8B8B8B 100%);
+    color: #000000;
+    border-style: solid;
+    border-width: 2px;
+    border-top-color: #FFFFFF;
+    border-left-color: #FFFFFF;
+    border-right-color: #505050;
+    border-bottom-color: #505050;
+}
+
+#pulseaudio.muted {
+    color: #FF0000;
+}
+
+/* Tray */
+#tray {
+    padding: 2px 8px;
+    margin: 2px 4px;
+    background: linear-gradient(135deg, #A9A9A9 0%, #8B8B8B 100%);
+    border-style: solid;
+    border-width: 2px;
+    border-top-color: #505050;
+    border-left-color: #505050;
+    border-right-color: #FFFFFF;
+    border-bottom-color: #FFFFFF;
+}
+
+/* Custom Modules - System Monitor Bars */
+#custom-cpu,
+#custom-ram,
+#custom-swap,
+#custom-temp,
+#custom-net-down,
+#custom-net-up,
+#custom-disk-read,
+#custom-disk-write,
+#custom-procs {
+    padding: 2px 6px;
+    margin: 2px 2px;
+    background: #000000;
+    color: #00FF00;
+    border-style: solid;
+    border-width: 2px;
+    border-top-color: #505050;
+    border-left-color: #505050;
+    border-right-color: #FFFFFF;
+    border-bottom-color: #FFFFFF;
+    font-family: "Monospace", monospace;
+    font-size: 11px;
+    min-width: 50px;
+}
+
+/* CPU - Green to Red gradient */
+#custom-cpu {
+    color: #00FF00;
+}
+
+/* RAM - Blue */
+#custom-ram {
+    color: #4169E1;
+}
+
+/* SWAP - Purple */
+#custom-swap {
+    color: #9370DB;
+}
+
+/* Temperature - Orange/Red */
+#custom-temp {
+    color: #FF8C00;
+}
+
+/* Network Download - Green */
+#custom-net-down {
+    color: #00FF7F;
+}
+
+/* Network Upload - Cyan */
+#custom-net-up {
+    color: #00CED1;
+}
+
+/* Disk Read - Yellow */
+#custom-disk-read {
+    color: #FFD700;
+}
+
+/* Disk Write - Orange */
+#custom-disk-write {
+    color: #FFA500;
+}
+
+/* Process count - White */
+#custom-procs {
+    color: #FFFFFF;
+}
+
+/* Taskbar - Chunky Icons */
+#taskbar {
+    margin: 2px 4px;
+}
+
+#taskbar button {
+    padding: 2px 8px;
+    margin: 0 2px;
+    background: linear-gradient(135deg, #A9A9A9 0%, #8B8B8B 100%);
+    border-style: solid;
+    border-width: 2px;
+    border-top-color: #FFFFFF;
+    border-left-color: #FFFFFF;
+    border-right-color: #505050;
+    border-bottom-color: #505050;
+}
+
+#taskbar button:hover {
+    background: linear-gradient(135deg, #B8B8B8 0%, #9B9B9B 100%);
+}
+
+#taskbar button.active {
+    background: linear-gradient(135deg, #707070 0%, #8B8B8B 100%);
+    border-top-color: #505050;
+    border-left-color: #505050;
+    border-right-color: #FFFFFF;
+    border-bottom-color: #FFFFFF;
+}
+
+/* Tooltips - Classic style */
+tooltip {
+    background: #FFFFCC;
+    border: 2px solid #000000;
+    color: #000000;
+    font-family: "Monospace", monospace;
+}
+
+tooltip label {
+    color: #000000;
+}

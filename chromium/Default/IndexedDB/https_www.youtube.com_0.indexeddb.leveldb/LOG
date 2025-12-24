@@ -1,0 +1,6 @@
+2025/12/13-15:13:16.819 319cfb Reusing MANIFEST /home/el/.config/chromium/Default/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/12/13-15:13:16.820 319cfb Recovering log #3
+2025/12/13-15:13:16.827 319cfb Reusing old log /home/el/.config/chromium/Default/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb/000003.log 
+2025/12/13-15:13:19.677 319cf9 Level-0 table #5: started
+2025/12/13-15:13:19.696 319cf9 Level-0 table #5: 1424354 bytes OK
+2025/12/13-15:13:19.707 319cf9 Delete type=0 #3

@@ -1,0 +1,164 @@
+<project version="4">
+  <component name="BookmarksManager">
+    <option name="groups">
+      <GroupState>
+        <option name="name" value="stylespy" />
+      </GroupState>
+    </option>
+  </component>
+  <component name="FileEditorManager">
+    <leaf ideFingerprint="1423lrm6y0283" SIDE_TABS_SIZE_LIMIT_KEY="-1">
+      <file current-in-tab="true">
+        <entry file="file://$PROJECT_DIR$/README.md" file-id="286" managing-fs="1764054294663">
+          <provider editor-type-id="split-provider[text-editor;markdown-preview-editor]" selected="true">
+            <state split_layout="SHOW_PREVIEW" is_vertical_split="false">
+              <first_editor />
+              <second_editor />
+            </state>
+          </provider>
+        </entry>
+        <tab><![CDATA[{"tabTitle":"README.md","foregroundColor":-2104859,"textAttributes":{"name":"a"},"icon":[10,57,99,111,109,46,105,110,116,101,108,108,105,106,46,117,105,46,105,99,111,110,115,46,82,97,115,116,101,114,105,122,101,100,73,109,97,103,101,68,97,116,97,76,111,97,100,101,114,68,101,115,99,114,105,112,116,111,114,18,96,10,24,105,99,111,110,115,47,77,97,114,107,100,111,119,110,80,108,117,103,105,110,46,115,118,103,18,24,105,99,111,110,115,47,101,120,112,117,105,47,109,97,114,107,100,111,119,110,46,115,118,103,26,29,111,114,103,46,105,110,116,101,108,108,105,106,46,112,108,117,103,105,110,115,46,109,97,114,107,100,111,119,110,40,-33,-55,-17,-63,-7,-1,-1,-1,-1,1,48,0]}]]></tab>
+      </file>
+    </leaf>
+  </component>
+  <component name="FileTypeUsageLocalSummary"><![CDATA[{
+  "data": {
+    "Markdown": {
+      "usageCount": 2,
+      "lastUsed": 1765881602696
+    }
+  }
+}]]></component>
+  <component name="IdeDocumentHistory">{}</component>
+  <component name="IgnoredFileRootStore">
+    <option name="generatedRoots">
+      <set>
+        <option value="$PROJECT_DIR$/.idea" />
+      </set>
+    </option>
+  </component>
+  <component name="LanguageUsageStatistics">
+    <language id="Markdown">
+      <summary usageCount="2" lastUsage="1765881602699" />
+    </language>
+  </component>
+  <component name="ProjectView">
+    <navigator currentView="ProjectPane" proportions="" version="1" />
+    <panes>
+      <pane id="PackagesPane" />
+      <pane id="ProjectPane" />
+      <pane id="Scope" />
+      <pane id="AndroidView">
+        <subPane>
+          <expand>
+            <path>
+              <item name="stylespy" type="1abcf292:AndroidViewProjectNode" />
+              <item name="stylespy" type="e9137016:NonAndroidModuleNode" />
+            </path>
+          </expand>
+          <select />
+          <presentation>
+            <attributes />
+            <data iconPath="expui/toolwindows/project.svg" iconPlugin="com.intellij" isLeaf="false" text="stylespy" />
+            <item name="stylespy" type="1abcf292:AndroidViewProjectNode" />
+            <presentation>
+              <attributes />
+              <data iconPath="expui/nodes/module.svg" iconPlugin="com.intellij" isLeaf="false" text="stylespy" />
+              <item name="stylespy" type="e9137016:NonAndroidModuleNode" />
+              <presentation>
+                <attributes />
+                <data iconPath="expui/nodes/sourceRoot.svg" iconPlugin="com.intellij" isLeaf="false" text="java" />
+                <item name="java" type="f7eae187:NonAndroidSourceTypeNode" />
+              </presentation>
+              <presentation>
+                <attributes />
+                <data iconPath="expui/nodes/sourceRoot.svg" iconPlugin="com.intellij" isLeaf="true" text="tests" />
+                <item name="tests" type="f7eae187:NonAndroidSourceTypeNode" />
+              </presentation>
+            </presentation>
+            <presentation>
+              <attributes />
+              <data iconPath="studio/icons/shell/filetree/android-module.svg" iconPlugin="org.jetbrains.android" isLeaf="false" text="stylespy_android" />
+              <item name="stylespy_android" type="feadf853:AndroidModuleNode" />
+            </presentation>
+          </presentation>
+        </subPane>
+      </pane>
+    </panes>
+  </component>
+  <component name="ReaderModeSettings">
+    <option name="enableVisualFormatting" value="false" />
+  </component>
+  <component name="RunConfigurationStartHistory">
+    <history>
+      <element setting="Flutter.main.dart" />
+    </history>
+  </component>
+  <component name="ToolWindowManager">
+    <layoutV2>
+      <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.16340041" />
+      <window_info id="Commit" order="1" weight="0.25" />
+      <window_info id="Resources Explorer" order="2" weight="0.25" />
+      <window_info anchor="bottom" id="Version Control" order="0" />
+      <window_info anchor="bottom" id="Terminal" order="1" />
+      <window_info anchor="bottom" id="Problems" order="2" />
+      <window_info anchor="bottom" id="Problems View" order="3" />
+      <window_info anchor="bottom" id="Logcat" order="4" />
+      <window_info anchor="bottom" id="App Quality Insights" order="5" />
+      <window_info anchor="bottom" id="Build" order="6" />
+      <window_info anchor="bottom" id="Run" order="7" show_stripe_button="false" weight="0.08179013" />
+      <window_info anchor="right" content_ui="combo" id="Notifications" order="0" weight="0.25" />
+      <window_info anchor="right" id="Gradle" order="1" weight="0.25" />
+      <window_info anchor="right" id="Device Manager" order="2" weight="0.25" />
+      <window_info anchor="right" id="Device Manager 2" order="3" weight="0.329714" />
+      <window_info active="true" anchor="right" id="Running Devices" order="4" visible="true" weight="0.4245233" />
+      <window_info anchor="right" id="StudioBot" order="5" weight="0.25" />
+      <window_info anchor="right" id="Assistant" order="6" weight="0.32959402" />
+      <window_info anchor="right" id="Flutter Deep Links" order="7" />
+      <window_info anchor="right" id="Flutter DevTools" order="8" />
+      <window_info anchor="right" id="Flutter DevTools Extensions" order="9" />
+      <window_info anchor="right" id="Flutter Property Editor" order="10" />
+      <window_info anchor="right" id="Flutter Widget Preview" order="11" />
+      <unified_weights bottom="0.08179013" left="0.16340041" right="0.4245233" />
+    </layoutV2>
+    <recentWindows>
+      <value>Running Devices</value>
+      <value>Run</value>
+      <value>Project</value>
+      <value>Device Manager 2</value>
+      <value>Assistant</value>
+    </recentWindows>
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="1280" y="0" key="#Plugins" timestamp="1765881597192">
+      <screen x="0" y="0" width="3200" height="1080" />
+    </state>
+    <state x="1280" y="0" key="#Plugins/0.0.3200.1080@0.0.3200.1080" timestamp="1765881597192" />
+    <state width="1806" height="37" key="GridCell.Tab.0.bottom" timestamp="1765882546805">
+      <screen x="0" y="0" width="3200" height="1080" />
+    </state>
+    <state width="1806" height="37" key="GridCell.Tab.0.bottom/0.0.3200.1080@0.0.3200.1080" timestamp="1765882546805" />
+    <state width="1806" height="37" key="GridCell.Tab.0.center" timestamp="1765882546805">
+      <screen x="0" y="0" width="3200" height="1080" />
+    </state>
+    <state width="1806" height="37" key="GridCell.Tab.0.center/0.0.3200.1080@0.0.3200.1080" timestamp="1765882546805" />
+    <state width="1806" height="37" key="GridCell.Tab.0.left" timestamp="1765882546804">
+      <screen x="0" y="0" width="3200" height="1080" />
+    </state>
+    <state width="1806" height="37" key="GridCell.Tab.0.left/0.0.3200.1080@0.0.3200.1080" timestamp="1765882546804" />
+    <state width="1806" height="37" key="GridCell.Tab.0.right" timestamp="1765882546805">
+      <screen x="0" y="0" width="3200" height="1080" />
+    </state>
+    <state width="1806" height="37" key="GridCell.Tab.0.right/0.0.3200.1080@0.0.3200.1080" timestamp="1765882546805" />
+  </component>
+  <component name="editorHistoryManager">
+    <entry file="file://$PROJECT_DIR$/README.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SHOW_PREVIEW" is_vertical_split="false">
+          <first_editor />
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+  </component>
+</project>

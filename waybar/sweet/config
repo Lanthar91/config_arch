@@ -1,0 +1,87 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 36, // Чуть выше обычного, чтобы модули были "пухлыми"
+    "spacing": 4,
+    "margin-top": 4,
+    "margin-left": 8,
+    "margin-right": 8,
+
+    // Модули слева
+    "modules-left": [
+        "niri/workspaces", // Или sway/workspaces, wlr/workspaces
+        "custom/separator",
+        "cpu",
+        "memory"
+    ],
+
+    // Модуль по центру
+    "modules-center": [
+        "clock"
+    ],
+
+    // Модули справа
+    "modules-right": [
+        "pulseaudio",
+        "network",
+        "battery",
+        "custom/separator",
+        "tray"
+    ],
+
+    // --- Настройка модулей ---
+
+
+    "niri/workspaces": {
+        "format": "{icon}",
+        "format-icons": {
+            "active": "●",
+            "default": "○"
+        }
+    },
+
+    "clock": {
+        "format": "  {:%H:%M    %d.%m}",
+        "tooltip-format": "<big>{:%Y %B}</big>\n<tt>{calendar}</tt>"
+    },
+
+    "cpu": {
+        "format": " {usage}%",
+        "tooltip": false
+    },
+
+    "memory": {
+        "format": " {}%"
+    },
+
+    "battery": {
+        "states": {
+            "warning": 30,
+            "critical": 15
+        },
+        "format": "{icon} {capacity}%",
+        "format-charging": " {capacity}%",
+        "format-icons": ["", "", "", "", ""]
+    },
+
+    "network": {
+        "format-wifi": "  {essid}",
+        "format-ethernet": "  Eth",
+        "format-disconnected": " Disconnected"
+    },
+
+    "pulseaudio": {
+        "format": "{icon} {volume}%",
+        "format-muted": " Muted",
+        "format-icons": {
+            "default": ["", "", ""]
+        },
+        "on-click": "pavucontrol"
+    },
+    
+    "custom/separator": {
+        "format": "|",
+        "interval": "once",
+        "tooltip": false
+    }
+}
